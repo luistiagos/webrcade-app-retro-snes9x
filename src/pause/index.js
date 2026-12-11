@@ -173,6 +173,7 @@ export class EmulatorPauseScreen extends Component {
         ) : null}
         {mode === ModeEnum.CONTROLS ? (
           <ViewControlsEditor
+            inlineEdit
             onClose={closeCallback}
             tabs={[
               {
